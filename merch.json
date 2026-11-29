@@ -1,5 +1,46 @@
 [
   {
+    "product_id": "15575401529564",
+    "handle": "otonosekanade_membershiplaunch_anniversary_3rd",
+    "title_jp": "音乃瀬奏 メンバーシップ開設3周年記念グッズ",
+    "title_en": "Otonose Kanade Membership Launch 3rd Anniversary Commemorative Merchandise",
+    "tags_jp": [
+      "__yt_checkout",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_音乃瀬奏",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "__yt_checkout",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_音乃瀬奏",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "categories": [
+      "バッジ・ピンバッジ",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/otonosekanade_membershiplaunch_anniversary_3rd/holo_OtonoseKanade_members_only_banner_EN_261119_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/otonosekanade_membershiplaunch_anniversary_3rd/holo_OtonoseKanade_members_only_banner_EN_261119_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/otonosekanade_membershiplaunch_anniversary_3rd/holo_OtonoseKanade_members_only_banner_EN_261119_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/otonosekanade_membershiplaunch_anniversary_3rd/holo_OtonoseKanade_members_only_banner_EN_261119_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/otonosekanade_membershiplaunch_anniversary_3rd/holo_OtonoseKanade_members_only_banner_EN_261119_ol_6.webp"
+    ],
+    "min_price": 1540,
+    "max_price": 5060,
+    "published_at": "2026-11-29T23:00:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15579003388124",
     "handle": "yukihanalamy_1stlive_promessedeneige_madetoorder",
     "title_jp": "【受注生産】雪花ラミィ 1st LIVE “Promesse de neige” ライブグッズ",
