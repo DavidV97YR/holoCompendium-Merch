@@ -1,5 +1,83 @@
 [
   {
+    "product_id": "15579003388124",
+    "handle": "yukihanalamy_1stlive_promessedeneige_madetoorder",
+    "title_jp": "【受注生産】雪花ラミィ 1st LIVE “Promesse de neige” ライブグッズ",
+    "title_en": "[Made-to-order] Yukihana Lamy 1st LIVE “Promesse de neige” Concert Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_雪花ラミィ",
+      "Unit_ホロライブ5期生",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_雪花ラミィ",
+      "Unit_ホロライブ5期生",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "タペストリー"
+    ],
+    "merch_categories": [
+      "イベント・ライブグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_madetoorder/270226_Yukihana_Lamy1st_ENTOP_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_madetoorder/270226_Yukihana_Lamy1st_EN_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_madetoorder/270226_Yukihana_Lamy1st_EN_9.webp"
+    ],
+    "min_price": 3300,
+    "max_price": 3740,
+    "published_at": "2026-11-29T21:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15575668261084",
+    "handle": "yukihanalamy_1stlive_promessedeneige_advancedshipping",
+    "title_jp": "【先行発送】雪花ラミィ 1st LIVE “Promesse de neige” ライブグッズ",
+    "title_en": "[Advanced shipping] Yukihana Lamy 1st LIVE “Promesse de neige” Concert Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Talent_雪花ラミィ",
+      "Unit_ホロライブ5期生",
+      "予約販売"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Talent_雪花ラミィ",
+      "Unit_ホロライブ5期生",
+      "予約販売"
+    ],
+    "categories": [
+      "バッジ・ピンバッジ",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "イベント・ライブグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_ENTOP_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_1.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/yukihanalamy_1stlive_promessedeneige_advancedshipping/270226_Yukihana_Lamy1st_EN_7.webp"
+    ],
+    "min_price": 500,
+    "max_price": 11700,
+    "published_at": "2026-11-29T21:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15575317119196",
     "handle": "hakuikoyori_anniversary_5th",
     "title_jp": "博衣こより 活動5周年記念",
