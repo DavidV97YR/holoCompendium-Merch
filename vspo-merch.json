@@ -1768,7 +1768,7 @@
     "max_price": 13000,
     "published_at": "2026-09-30T20:42:42+09:00",
     "is_available": false,
-    "delisted_at": null,
+    "delisted_at": "2026-11-30T11:01:13.223Z",
     "sale_start": null,
     "sale_end": "2026-10-15T00:00:00+09:00",
     "sale_v": 3,
@@ -2395,8 +2395,8 @@
     "min_price": 14000,
     "max_price": 14000,
     "published_at": "2026-09-24T18:30:04+09:00",
-    "is_available": true,
-    "delisted_at": null,
+    "is_available": false,
+    "delisted_at": "2026-11-30T11:01:13.223Z",
     "series": [
       "VSPO!LOOK",
       "VSPO!LOOK SEASON"
