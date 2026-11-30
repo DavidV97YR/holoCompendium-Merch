@@ -11874,7 +11874,7 @@
     "min_price": 19800,
     "max_price": 19800,
     "published_at": "2026-08-02T21:00:04+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
