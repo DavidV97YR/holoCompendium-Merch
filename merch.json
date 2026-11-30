@@ -1,5 +1,41 @@
 [
   {
+    "product_id": "15579083243740",
+    "handle": "juufuuteiraden_okayamacastle_collabmerch",
+    "title_jp": "岡山城再建60周年×儒烏風亭らでん コラボグッズ",
+    "title_en": "Okayama Castle Reconstruction 60th Anniversary × Juufuutei Raden Collab Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_儒烏風亭らでん",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_儒烏風亭らでん",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/juufuuteiraden_okayamacastle_collabmerch/holo_banner_Okayama_Castle_60th_Anv_x_Juufuutei_Raden_Collab_Merch_EN_261120_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/juufuuteiraden_okayamacastle_collabmerch/holo_banner_Okayama_Castle_60th_Anv_x_Juufuutei_Raden_Collab_Merch_EN_261120_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/juufuuteiraden_okayamacastle_collabmerch/holo_banner_Okayama_Castle_60th_Anv_x_Juufuutei_Raden_Collab_Merch_EN_261120_4.webp"
+    ],
+    "min_price": 2200,
+    "max_price": 2200,
+    "published_at": "2026-11-30T18:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15575401529564",
     "handle": "otonosekanade_membershiplaunch_anniversary_3rd",
     "title_jp": "音乃瀬奏 メンバーシップ開設3周年記念グッズ",
@@ -3387,7 +3423,7 @@
     "min_price": 2200,
     "max_price": 2200,
     "published_at": "2026-10-30T22:30:01+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -70575,7 +70611,7 @@
     "min_price": 3740,
     "max_price": 3740,
     "published_at": "2024-11-15T18:00:11+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null,
     "categories": [
       "ぬいぐるみ"
