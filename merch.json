@@ -1,5 +1,47 @@
 [
   {
+    "product_id": "15579040579804",
+    "handle": "kazamairoha_anniversary_5th",
+    "title_jp": "風真いろは 活動5周年記念",
+    "title_en": "Kazama Iroha 5th Anniversary",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_風真いろは",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_風真いろは",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "categories": [
+      "キーホルダー・ストラップ",
+      "アパレル・アパレル小物",
+      "生活雑貨",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kazamairoha_anniversary_5th/holo_KazamaIroha_5th_banner_EN_261125_ol_7.webp"
+    ],
+    "min_price": 1320,
+    "max_price": 14740,
+    "published_at": "2026-11-30T20:55:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15579083243740",
     "handle": "juufuuteiraden_okayamacastle_collabmerch",
     "title_jp": "岡山城再建60周年×儒烏風亭らでん コラボグッズ",
