@@ -1,5 +1,145 @@
 [
   {
+    "product_id": "15581623582940",
+    "handle": "hololiveholox_live2026_firstmission_bluray",
+    "title_jp": "秘密結社holoX Live 2026「First MISSION」 Blu-ray",
+    "title_en": "Secret Society holoX Live 2026 “First MISSION” Blu-ray",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "categories": [
+      "CD・LP・BD"
+    ],
+    "merch_categories": [
+      "イベント・ライブグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_bluray/holoX_LIVE_Blu-ray_banner-02_EN_1500x1500_1117.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_bluray/holoX_LIVE_Blu-ray_banner-03_EN_1500x1500_1117.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_bluray/holoX_LIVE_Blu-ray_banner-04_EN_1500x1500_1117.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_bluray/holoX_LIVE_Blu-ray_banner-05_EN_1500x1500_1119.webp"
+    ],
+    "min_price": 9900,
+    "max_price": 9900,
+    "published_at": "2026-12-01T22:00:06+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15581585342684",
+    "handle": "hololiveholox_live2026_firstmission_resale",
+    "title_jp": "【再販売】　秘密結社holoX Live 2026「First MISSION」ライブグッズ",
+    "title_en": "[Resale] Secret Society holoX Live 2026 “First MISSION” Concert Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX"
+    ],
+    "categories": [
+      "バッジ・ピンバッジ",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/20261116_holoX_live_goods_banner_1080x1080___en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou05.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou06.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou12.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou07.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_live2026_firstmission_resale/holoXLive2026_bannerEN_senkou09.webp"
+    ],
+    "min_price": 500,
+    "max_price": 4000,
+    "published_at": "2026-12-01T22:00:05+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15580312895708",
+    "handle": "hololiveholox_anniversary_2026",
+    "title_jp": "Secret Society holoX Anniversary Parade -Celestial-",
+    "title_en": "Secret Society holoX Anniversary Parade -Celestial-",
+    "tags_jp": [
+      "AnniversaryParade-Celestial-",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "AnniversaryParade-Celestial-",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ラプラス・ダークネス",
+      "Talent_博衣こより",
+      "Talent_風真いろは",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "生活雑貨"
+    ],
+    "merch_categories": [
+      "ユニット記念グッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololiveholox_anniversary_2026/holo_Secret_Society_holoX_Anniversary_Parade_-Celestial-_banner_EN_261127_9.webp"
+    ],
+    "min_price": 1100,
+    "max_price": 11880,
+    "published_at": "2026-12-01T22:00:04+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15580252045532",
     "handle": "hakosbaelz_1stconcert_regalia_secondaryorder",
     "title_jp": "【2次販売】Hakos Baelz 1st Concert “REGALIA”ライブグッズ",
