@@ -1,5 +1,58 @@
 [
   {
+    "product_id": "15580252045532",
+    "handle": "hakosbaelz_1stconcert_regalia_secondaryorder",
+    "title_jp": "【2次販売】Hakos Baelz 1st Concert “REGALIA”ライブグッズ",
+    "title_en": "【Secondary order】Hakos Baelz 1st Concert “REGALIA” Concert Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ハコス・ベールズ",
+      "Unit_ホロライブ-Promise-",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_ハコス・ベールズ",
+      "Unit_ホロライブ-Promise-",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "キーホルダー・ストラップ",
+      "バッジ・ピンバッジ",
+      "ぬいぐるみ",
+      "タペストリー",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "イベント・ライブグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_TOP.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_set.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_bonus.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_lightstick.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_ecobag.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_headband.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_keychain.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_acrylicpanel.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_Tshirt.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_towel.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_buttonbadge.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_acrylicstand.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_tapestry.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakosbaelz_1stconcert_regalia_secondaryorder/261201_HakosBaelz1st_EN_lightstickcover.webp"
+    ],
+    "min_price": 500,
+    "max_price": 10200,
+    "published_at": "2026-12-01T21:30:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15579040579804",
     "handle": "kazamairoha_anniversary_5th",
     "title_jp": "風真いろは 活動5周年記念",
