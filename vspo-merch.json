@@ -1,5 +1,81 @@
 [
   {
+    "product_id": "15530428235963",
+    "handle": "sendoyuuhi-birthday2026",
+    "title_jp": "千燈ゆうひ 誕生日記念2026",
+    "title_en": "Sendo Yuuhi Birthday Merch2026",
+    "tags_jp": [
+      "NEW",
+      "TYPE_その他",
+      "TYPE_グッズ",
+      "TYPE_タペストリー・ポスター",
+      "TYPE_雑貨・小物",
+      "コンビニ決済終了日:2026-12-10",
+      "千燈ゆうひ",
+      "終了日指定あり"
+    ],
+    "tags_en": [
+      "NEW",
+      "TYPE_その他",
+      "TYPE_グッズ",
+      "TYPE_タペストリー・ポスター",
+      "TYPE_雑貨・小物",
+      "コンビニ決済終了日:2026-12-10",
+      "千燈ゆうひ",
+      "終了日指定あり"
+    ],
+    "categories": [
+      "タペストリー",
+      "キーホルダー・ストラップ",
+      "バッジ・ピンバッジ",
+      "生活雑貨"
+    ],
+    "merch_categories": [
+      "記念グッズ"
+    ],
+    "series": [],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/03_thumbnail_ef4b84b0-7d1f-44cd-93fd-b4bbd8361f63.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/06_df740700-7269-406e-95da-2f891063978b.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/11_4a2f4d23-5659-4774-a56c-a0295284df60.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_2c18bd57-b4d4-4a47-8268-e1c5c3875d11.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/07_d038fd5e-4a9b-4e82-b6b9-282152c80254.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_59452cde-562e-4563-be7d-78de2314aab9.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/09_082bb93d-2e24-4d08-b536-c5c6d3ced1dc.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_69e884d1-8f9d-4b39-b6d4-c839f44b1573.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/10_1dabe1bd-c98b-4c4b-98ed-e8645f53308a.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_f11b3a41-dd8e-4fc1-a302-0d1c8dcc809e.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_a581936e-8333-42c1-85a3-f036cc41a010.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_f9bf7aba-c81c-4ffb-9d74-62a659c6fcc0.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/08_8c743e0c-3853-4cec-86d5-e4718fe62fae.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/sendoyuuhi-birthday2026/t_ad0e8ab9-2f8d-4123-98fb-5fa25682455c.webp"
+    ],
+    "min_price": 500,
+    "max_price": 10000,
+    "published_at": "2026-12-03T17:45:03+09:00",
+    "is_available": true,
+    "delisted_at": null,
+    "sale_start": null,
+    "sale_end": "2026-12-18T00:00:00+09:00",
+    "sale_v": 3,
+    "shop_files": [
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png"
+    ]
+  },
+  {
     "product_id": "15530423189691",
     "handle": "sendoyuuhi-birthday2026-postcard",
     "title_jp": "千燈ゆうひ 誕生日記念2026 直筆サイン入りポストカード抽選応募ページ",
