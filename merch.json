@@ -1,5 +1,55 @@
 [
   {
+    "product_id": "15448671092956",
+    "handle": "ookamimio_figma",
+    "title_jp": "figma 大神ミオ",
+    "title_en": "figma Ookami Mio",
+    "tags_jp": [
+      "_ng_with_normal_group:OokamiMio_FG1023",
+      "Generation_ホロライブゲーマーズ",
+      "Group_ホロライブ",
+      "lo_gsc",
+      "Recommended_MERCH",
+      "Talent_大神ミオ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "_ng_with_normal_group:OokamiMio_FG1023",
+      "Generation_ホロライブゲーマーズ",
+      "Group_ホロライブ",
+      "lo_gsc",
+      "Recommended_MERCH",
+      "Talent_大神ミオ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "フィギュア"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/figma_mio_1080_1080_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_01.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/tokuten_EN_re.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_03.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_05.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_06.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_07.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_08.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_09.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_11.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ookamimio_figma/ookamimio_figma_12.webp"
+    ],
+    "min_price": 12800,
+    "max_price": 12800,
+    "published_at": "2026-12-03T12:30:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15592525988060",
     "handle": "hakuikoyori_koyorenium_productionlimited_hololiveofficialedition",
     "title_jp": "コヨリニウム完全生産限定版 hololive Official Edition",
