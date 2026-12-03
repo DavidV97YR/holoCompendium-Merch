@@ -1,5 +1,47 @@
 [
   {
+    "product_id": "15592525988060",
+    "handle": "hakuikoyori_koyorenium_productionlimited_hololiveofficialedition",
+    "title_jp": "コヨリニウム完全生産限定版 hololive Official Edition",
+    "title_en": "コヨリニウム完全生産限定版 hololive Official Edition",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_博衣こより",
+      "Unit_秘密結社holoX",
+      "受注生産商品",
+      "日本以外配送禁止"
+    ],
+    "tags_en": [],
+    "categories": [
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_1_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_2_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_3_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_4_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_5_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_6_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_7_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_8_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_9_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_10_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_11_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_12_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_13_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_koyorenium_productionlimited_hololiveofficialedition/20261203_Koyorenium_14_en.webp"
+    ],
+    "min_price": 15400,
+    "max_price": 15400,
+    "published_at": "2026-12-03T12:00:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15581623582940",
     "handle": "hololiveholox_live2026_firstmission_bluray",
     "title_jp": "秘密結社holoX Live 2026「First MISSION」 Blu-ray",
