@@ -49111,8 +49111,8 @@
     "min_price": 550,
     "max_price": 4400,
     "published_at": "2025-07-04T10:00:04+09:00",
-    "is_available": false,
-    "delisted_at": "2026-12-04T20:00:43.023Z",
+    "is_available": true,
+    "delisted_at": null,
     "categories": [
       "アクリルスタンド・アクリルパネル",
       "キーホルダー・ストラップ",
