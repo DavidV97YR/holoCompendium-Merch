@@ -1,5 +1,54 @@
 [
   {
+    "product_id": "15592216690908",
+    "handle": "kureijiollie_anniversary_6th",
+    "title_jp": "クレイジー・オリー 活動6周年記念",
+    "title_en": "Kureiji Ollie 6th Anniversary",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_クレイジー・オリー",
+      "Unit_ホロライブholoro",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_クレイジー・オリー",
+      "Unit_ホロライブholoro",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "ぬいぐるみ",
+      "ボイス",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kureijiollie_anniversary_6th/holo_KureijiOllie_6th_banner_EN_261126_ol_9.webp"
+    ],
+    "min_price": 1430,
+    "max_price": 21780,
+    "published_at": "2026-12-04T22:00:07+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15594970513628",
     "handle": "holosynq_wintercollection",
     "title_jp": "holoSynQ WINTER COLLECTION",
