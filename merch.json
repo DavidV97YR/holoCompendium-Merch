@@ -1,5 +1,60 @@
 [
   {
+    "product_id": "15594970513628",
+    "handle": "holosynq_wintercollection",
+    "title_jp": "holoSynQ WINTER COLLECTION",
+    "title_en": "holoSynQ WINTER COLLECTION",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_水宮枢",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_虎金妃笑虎",
+      "Talent_輪堂千速",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_水宮枢",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_虎金妃笑虎",
+      "Talent_輪堂千速",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW"
+    ],
+    "categories": [
+      "アパレル・アパレル小物"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/R_holo_holoSynQ_HOL_banner_EN_261030_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_9.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_11.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_12.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_13.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_14.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_15.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_16.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holosynq_wintercollection/holo_holoSynQ_HOL_banner_EN_261030_ol_17.webp"
+    ],
+    "min_price": 1650,
+    "max_price": 22000,
+    "published_at": "2026-12-04T19:30:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15583671648476",
     "handle": "hololive_christmasaudiostory_2026",
     "title_jp": "ホロライブ クリスマスボイス2026 ——銀華の余白を埋める、ふたりの体温。",
