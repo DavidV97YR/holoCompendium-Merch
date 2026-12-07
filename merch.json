@@ -2464,7 +2464,7 @@
     "min_price": 3000,
     "max_price": 6000,
     "published_at": "2026-11-18T16:00:04+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -2565,7 +2565,7 @@
     "min_price": 2200,
     "max_price": 10400,
     "published_at": "2026-11-17T20:00:04+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -2804,7 +2804,7 @@
     "min_price": 500,
     "max_price": 12400,
     "published_at": "2026-11-13T21:00:06+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -2848,7 +2848,7 @@
     "min_price": 1870,
     "max_price": 2860,
     "published_at": "2026-11-13T21:00:05+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -3238,7 +3238,7 @@
     "min_price": 1320,
     "max_price": 14520,
     "published_at": "2026-11-07T23:00:04+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -3884,7 +3884,7 @@
     "min_price": 550,
     "max_price": 2500,
     "published_at": "2026-11-02T12:30:03+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
@@ -3956,7 +3956,7 @@
     "min_price": 2200,
     "max_price": 15950,
     "published_at": "2026-11-01T21:00:05+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
