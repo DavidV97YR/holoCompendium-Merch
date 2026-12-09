@@ -3209,8 +3209,8 @@
     "min_price": 440,
     "max_price": 6600,
     "published_at": "2026-11-09T21:20:01+09:00",
-    "is_available": true,
-    "delisted_at": null
+    "is_available": false,
+    "delisted_at": "2026-12-09T06:30:54.999Z"
   },
   {
     "product_id": "15500283183324",
