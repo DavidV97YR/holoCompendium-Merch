@@ -1,5 +1,70 @@
 [
   {
+    "product_id": "15530429644987",
+    "handle": "narinmikure-birthday2026",
+    "title_jp": "美暮ナリン 誕生日記念2026",
+    "title_en": "Narin Mikure Birthday Merch 2026",
+    "tags_jp": [
+      "TYPE_その他",
+      "TYPE_アパレル",
+      "TYPE_グッズ",
+      "TYPE_雑貨・小",
+      "VSPO! EN",
+      "コンビニ決済不可",
+      "コンビニ決済終了日:2026-12-16",
+      "終了日指定あり",
+      "美暮ナリン"
+    ],
+    "tags_en": [
+      "TYPE_その他",
+      "TYPE_アパレル",
+      "TYPE_グッズ",
+      "TYPE_雑貨・小",
+      "VSPO! EN",
+      "コンビニ決済不可",
+      "コンビニ決済終了日:2026-12-16",
+      "終了日指定あり",
+      "美暮ナリン"
+    ],
+    "categories": [
+      "アパレル・アパレル小物",
+      "雑貨・小",
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "ステーショナリー"
+    ],
+    "merch_categories": [
+      "記念グッズ"
+    ],
+    "series": [],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/thumbnail_1.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Special-Birthday-Bundle.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Birthday-Bundle.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Matching-T-shirt.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Double-Layered-Acrylic-Panel.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Sitting-Acrylic-Standee-Set-2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/narinmikure-birthday2026/Badge.webp"
+    ],
+    "min_price": 650,
+    "max_price": 12250,
+    "published_at": "2026-12-10T12:30:04+09:00",
+    "is_available": true,
+    "delisted_at": null,
+    "sale_start": "2026-12-10T12:30:00+09:00",
+    "sale_end": "2026-12-23T16:59:00+09:00",
+    "sale_v": 2,
+    "shop_files": [
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png"
+    ]
+  },
+  {
     "product_id": "15530433183931",
     "handle": "komorimet-birthday2026-postcard",
     "title_jp": "小森めと 誕生日記念2026 直筆サイン入りポストカード抽選応募ページ",
