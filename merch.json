@@ -1,5 +1,53 @@
 [
   {
+    "product_id": "15613599252700",
+    "handle": "ririkaraden_anniversary_3rd",
+    "title_jp": "りりらでん 活動3周年記念グッズ",
+    "title_en": "Ririka & Raden 3rd Anniversary Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_一条莉々華",
+      "Talent_儒烏風亭らでん",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_一条莉々華",
+      "Talent_儒烏風亭らでん",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "ぬいぐるみ",
+      "アパレル・アパレル小物",
+      "生活雑貨",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_9.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ririkaraden_anniversary_3rd/holo_ririraden_3thgoods_banner_EN_261208png_10.webp"
+    ],
+    "min_price": 3190,
+    "max_price": 25300,
+    "published_at": "2026-12-10T22:00:05+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15607586881756",
     "handle": "ourokronii_nendoroid",
     "title_jp": "ねんどろいど オーロ・クロニー",
