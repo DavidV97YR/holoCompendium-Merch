@@ -1,5 +1,47 @@
 [
   {
+    "product_id": "15607586881756",
+    "handle": "ourokronii_nendoroid",
+    "title_jp": "ねんどろいど オーロ・クロニー",
+    "title_en": "Nendoroid Ouro Kronii",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "lo_gsc",
+      "Recommended_MERCH",
+      "Talent_オーロ・クロニー",
+      "Unit_ホロライブ-Promise-",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "lo_gsc",
+      "Recommended_MERCH",
+      "Talent_オーロ・クロニー",
+      "Unit_ホロライブ-Promise-",
+      "受注生産商品"
+    ],
+    "categories": [
+      "フィギュア"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_ourokronii_sp_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii01.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii03_20_281_29.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii06.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii05.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/ourokronii_nendoroid/nendoroid_Ouro_20Kronii04.webp"
+    ],
+    "min_price": 8900,
+    "max_price": 8900,
+    "published_at": "2026-12-10T12:00:09+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15605335261404",
     "handle": "kikiraravivi_christmaswithvivi",
     "title_jp": "綺々羅々ヴィヴィ ヴィヴィと過ごすクリスマスグッズ",
