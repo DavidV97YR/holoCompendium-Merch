@@ -48035,8 +48035,8 @@
     "min_price": 3740,
     "max_price": 3740,
     "published_at": "2025-07-17T18:00:02+09:00",
-    "is_available": false,
-    "delisted_at": "2026-12-10T06:30:43.960Z",
+    "is_available": true,
+    "delisted_at": null,
     "categories": [
       "ぬいぐるみ"
     ],
@@ -71481,8 +71481,8 @@
     "min_price": 3740,
     "max_price": 3740,
     "published_at": "2024-11-15T18:00:11+09:00",
-    "is_available": false,
-    "delisted_at": "2026-12-10T06:30:43.960Z",
+    "is_available": true,
+    "delisted_at": null,
     "categories": [
       "ぬいぐるみ"
     ],
