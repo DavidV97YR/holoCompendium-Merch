@@ -1,5 +1,56 @@
 [
   {
+    "product_id": "15620628054236",
+    "handle": "hololivegamers_anniversary_2026",
+    "title_jp": "hololive GAMERS Anniversary Parade -Celestial-",
+    "title_en": "hololive GAMERS Anniversary Parade -Celestial-",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_大神ミオ",
+      "Talent_戌神ころね",
+      "Talent_猫又おかゆ",
+      "Talent_白上フブキ",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブゲーマーズ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_大神ミオ",
+      "Talent_戌神ころね",
+      "Talent_猫又おかゆ",
+      "Talent_白上フブキ",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブゲーマーズ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "生活雑貨"
+    ],
+    "merch_categories": [
+      "ユニット記念グッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegamers_anniversary_2026/holo_GAMERS_AnniversaryParade2026_EN_261207_9.webp"
+    ],
+    "min_price": 1100,
+    "max_price": 11880,
+    "published_at": "2026-12-12T18:00:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15613599252700",
     "handle": "ririkaraden_anniversary_3rd",
     "title_jp": "りりらでん 活動3周年記念グッズ",
