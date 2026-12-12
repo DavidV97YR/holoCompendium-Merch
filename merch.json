@@ -1,5 +1,53 @@
 [
   {
+    "product_id": "15613924704476",
+    "handle": "kobokanaeru_birthday_2026",
+    "title_jp": "こぼ・かなえる 誕生日記念2026",
+    "title_en": "Kobo Kanaeru Birthday 2026",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_こぼ・かなえる",
+      "Unit_ホロライブholoh3ro",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_こぼ・かなえる",
+      "Unit_ホロライブholoh3ro",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "ぬいぐるみ",
+      "ボイス",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_2_30be8271-968b-4f18-b68d-ac2f65960da4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_3_cd3e6131-cc09-4feb-861b-75c3f6d68410.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_4_c27e2953-5faf-4235-8e7f-df8f3dc54f13.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_5_31cb4fd2-884a-48eb-9619-503c8909d0ed.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_6_885d4036-34b3-4027-971c-c3076500bb22.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_7_5fb21b14-4d49-47c2-bb60-d07e0fbd8fda.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/kobokanaeru_birthday_2026/holo_Kobo_Kanaeru_BC_bunner_EN_261204_ol_8_409291be-9ad2-4a1c-bd17-3ded5e722389.webp"
+    ],
+    "min_price": 1100,
+    "max_price": 15400,
+    "published_at": "2026-12-12T20:00:01+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15620628054236",
     "handle": "hololivegamers_anniversary_2026",
     "title_jp": "hololive GAMERS Anniversary Parade -Celestial-",
