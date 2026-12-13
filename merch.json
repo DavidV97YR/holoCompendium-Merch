@@ -1,5 +1,54 @@
 [
   {
+    "product_id": "15617565589724",
+    "handle": "shiorinovella_sistershiori_sundayclearance",
+    "title_jp": "シオリ・ノヴェラ シスター・シオリのサンデー・クリアランスグッズ",
+    "title_en": "Shiori Novella Sister Shiori's Sunday Clearance Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_シオリ・ノヴェラ",
+      "Unit_ホロライブ-Advent-",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_シオリ・ノヴェラ",
+      "Unit_ホロライブ-Advent-",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "ぬいぐるみ",
+      "ボイス",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/shiorinovella_sistershiori_sundayclearance/holo_SisterShiori_banner_EN_261210_9.webp"
+    ],
+    "min_price": 1100,
+    "max_price": 17050,
+    "published_at": "2026-12-13T10:35:01+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15613924704476",
     "handle": "kobokanaeru_birthday_2026",
     "title_jp": "こぼ・かなえる 誕生日記念2026",
