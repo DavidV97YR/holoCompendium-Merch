@@ -1,5 +1,56 @@
 [
   {
+    "product_id": "15616961052892",
+    "handle": "nakiriayame_birthday_2026",
+    "title_jp": "百鬼あやめ 誕生日記念2026",
+    "title_en": "Nakiri Ayame Birthday 2026",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_百鬼あやめ",
+      "Unit_ホロライブ2期生",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_百鬼あやめ",
+      "Unit_ホロライブ2期生",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "ぬいぐるみ",
+      "ボイス",
+      "フィギュア",
+      "アパレル・アパレル小物",
+      "生活雑貨",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/nakiriayame_birthday_2026/holo_NakiriAyame_BC_banner_EN_261204_ol_9.webp"
+    ],
+    "min_price": 1650,
+    "max_price": 22000,
+    "published_at": "2026-12-13T21:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15617565589724",
     "handle": "shiorinovella_sistershiori_sundayclearance",
     "title_jp": "シオリ・ノヴェラ シスター・シオリのサンデー・クリアランスグッズ",
