@@ -6261,7 +6261,7 @@
     "min_price": 300,
     "max_price": 300,
     "published_at": "2026-10-09T18:00:01+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null
   },
   {
