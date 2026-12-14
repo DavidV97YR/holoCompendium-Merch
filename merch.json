@@ -1,5 +1,73 @@
 [
   {
+    "product_id": "15620997710044",
+    "handle": "situationhololive_yourbirthday",
+    "title_jp": "Situation hololive -Your Birthday-",
+    "title_en": "Situation hololive -Your Birthday-",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "situationhololive",
+      "Talent_ラプラス・ダークネス",
+      "Talent_儒烏風亭らでん",
+      "Talent_夏色まつり",
+      "Talent_姫森ルーナ",
+      "Talent_尾丸ポルカ",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブ4期生",
+      "Unit_ホロライブ5期生",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "situationhololive",
+      "Talent_ラプラス・ダークネス",
+      "Talent_儒烏風亭らでん",
+      "Talent_夏色まつり",
+      "Talent_姫森ルーナ",
+      "Talent_尾丸ポルカ",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブ4期生",
+      "Unit_ホロライブ5期生",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "ぬいぐるみ",
+      "アパレル・アパレル小物",
+      "生活雑貨",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_12.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_13.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_9.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/situationhololive_yourbirthday/holo_Situation_hololive_-Your_Birthday-_banner_EN_1208_wol_11.webp"
+    ],
+    "min_price": 550,
+    "max_price": 10780,
+    "published_at": "2026-12-14T18:00:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15626749444316",
     "handle": "holodori_randombuttonbadge_sodapoplagoon",
     "title_jp": "ホロドリ 缶バッジ ソーダポップラグーンver.",
