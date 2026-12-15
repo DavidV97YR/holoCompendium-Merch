@@ -1,5 +1,56 @@
 [
   {
+    "product_id": "15624395686108",
+    "handle": "mizumiyasu_observer",
+    "title_jp": "水宮枢 観察者グッズ",
+    "title_en": "Mizumiya Su Observer Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_水宮枢",
+      "Unit_FLOWGLOW",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_水宮枢",
+      "Unit_FLOWGLOW",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "ぬいぐるみ",
+      "ボイス",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/mizumiyasu_observer/holo_BC_banner_Mizumiya_Su_EN_261208_ol_9.webp"
+    ],
+    "min_price": 550,
+    "max_price": 15400,
+    "published_at": "2026-12-15T19:50:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15620342448348",
     "handle": "hololive_asmr_tipsyandneedingyou",
     "title_jp": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス",
