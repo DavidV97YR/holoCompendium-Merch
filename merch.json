@@ -1,5 +1,116 @@
 [
   {
+    "product_id": "15620342448348",
+    "handle": "hololive_asmr_tipsyandneedingyou",
+    "title_jp": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス",
+    "title_en": "hololive Slice-of-Life Whispering ASMR: Tipsy and Needing You",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_AZKi",
+      "Talent_ロボ子さん",
+      "Talent_一条莉々華",
+      "Talent_博衣こより",
+      "Talent_尾丸ポルカ",
+      "Talent_桃鈴ねね",
+      "Talent_熱千めら",
+      "Talent_癒月ちょこ",
+      "Talent_白銀ノエル",
+      "Talent_百鬼あやめ",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_赤井はあと",
+      "Talent_輪堂千速",
+      "Talent_雪花ラミィ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_アソビまわり隊",
+      "Unit_ホロライブ0期生",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブ2期生",
+      "Unit_ホロライブ3期生",
+      "Unit_ホロライブ5期生",
+      "Unit_秘密結社holoX",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_AZKi",
+      "Talent_ロボ子さん",
+      "Talent_一条莉々華",
+      "Talent_博衣こより",
+      "Talent_尾丸ポルカ",
+      "Talent_桃鈴ねね",
+      "Talent_熱千めら",
+      "Talent_癒月ちょこ",
+      "Talent_白銀ノエル",
+      "Talent_百鬼あやめ",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_赤井はあと",
+      "Talent_輪堂千速",
+      "Talent_雪花ラミィ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_アソビまわり隊",
+      "Unit_ホロライブ0期生",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブ2期生",
+      "Unit_ホロライブ3期生",
+      "Unit_ホロライブ5期生",
+      "Unit_秘密結社holoX",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "ボイス"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololive_asmr_tipsyandneedingyou/20261215_TipsyandNeedingYou_EN_02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololive_asmr_tipsyandneedingyou/20261215_TipsyandNeedingYou_EN_03.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololive_asmr_tipsyandneedingyou/20261215_TipsyandNeedingYou_EN_04.webp"
+    ],
+    "min_price": 1000,
+    "max_price": 14000,
+    "published_at": "2026-12-15T18:00:05+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15617048150236",
+    "handle": "hololive_tipsyandneedingyou_januarycalendar",
+    "title_jp": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス 1月カレンダーブロマイド",
+    "title_en": "ホロライブ 日常ささやき「酔っちゃった、甘えてもいい？」ボイス 1月カレンダーブロマイド",
+    "tags_jp": [
+      "_codegen",
+      "DigitalContents",
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "sliceoflifewhispering_photocard",
+      "Talent_白銀ノエル",
+      "Talent_輪堂千速",
+      "Unit_FLOWGLOW",
+      "Unit_ホロライブ3期生",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [],
+    "categories": [],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololive_tipsyandneedingyou_januarycalendar/20261215_TipsyandNeedingYou_calendar_photo_card_EN_02.webp"
+    ],
+    "min_price": 300,
+    "max_price": 300,
+    "published_at": "2026-12-15T18:00:04+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15620997710044",
     "handle": "situationhololive_yourbirthday",
     "title_jp": "Situation hololive -Your Birthday-",
