@@ -1,5 +1,57 @@
 [
   {
+    "product_id": "15626352558300",
+    "handle": "takanelui_1stlive_rebellion_secondaryorder",
+    "title_jp": "【2次販売】鷹嶺ルイ1stライブ \"REBELLION\"ライブグッズ",
+    "title_en": "【Secondary order】Takane Lui 1st Live \"REBELLION\" Concert Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_鷹嶺ルイ",
+      "Unit_秘密結社holoX",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "キーホルダー・ストラップ",
+      "バッジ・ピンバッジ",
+      "タペストリー",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "イベント・ライブグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Lui1st_EN_TOP2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Lui1st_EN_acrylicpanel_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Lui1st_EN_keychain.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_04.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_05.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_06.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_07.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_08.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_09.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_11.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_12.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_13.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/takanelui_1stlive_rebellion_secondaryorder/261216_Takane_Lui_EN_14.webp"
+    ],
+    "min_price": 500,
+    "max_price": 10300,
+    "published_at": "2026-12-16T21:30:04+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15624395686108",
     "handle": "mizumiyasu_observer",
     "title_jp": "水宮枢 観察者グッズ",
