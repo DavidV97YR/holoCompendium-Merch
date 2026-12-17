@@ -1,5 +1,51 @@
 [
   {
+    "product_id": "15652681122012",
+    "handle": "rosamiasisters_asmr_sleepover",
+    "title_jp": "RosaMiA「三姉妹とお泊まり」ASMRボイス",
+    "title_en": "RosaMiA \"Sisters' Sleepover\" ASMR",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_AZKi",
+      "Talent_アキ・ローゼンタール",
+      "Talent_大神ミオ",
+      "Unit_ホロライブ0期生",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブゲーマーズ",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_AZKi",
+      "Talent_アキ・ローゼンタール",
+      "Talent_大神ミオ",
+      "Unit_ホロライブ0期生",
+      "Unit_ホロライブ1期生",
+      "Unit_ホロライブゲーマーズ",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "ボイス"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/rosamiasisters_asmr_sleepover/20261217_RosaMiA_Sisters_Sleepover_ASMR_EN_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/rosamiasisters_asmr_sleepover/20261217_RosaMiA_Sisters_Sleepover_ASMR_EN_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/rosamiasisters_asmr_sleepover/20261217_RosaMiA_Sisters_Sleepover_ASMR_EN_4.webp"
+    ],
+    "min_price": 2500,
+    "max_price": 10000,
+    "published_at": "2026-12-17T20:00:05+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15626352558300",
     "handle": "takanelui_1stlive_rebellion_secondaryorder",
     "title_jp": "【2次販売】鷹嶺ルイ1stライブ \"REBELLION\"ライブグッズ",
