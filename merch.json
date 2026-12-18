@@ -1,5 +1,52 @@
 [
   {
+    "product_id": "15646730158300",
+    "handle": "houshoumarine_1-7scalefigure",
+    "title_jp": "【再販】1/7 スケールフィギュア 宝鐘マリン",
+    "title_en": "[Rerelease] Houshou Marine 1/7 scale Painted Figure",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_宝鐘マリン",
+      "Unit_ホロライブ3期生",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_宝鐘マリン",
+      "Unit_ホロライブ3期生",
+      "受注生産商品"
+    ],
+    "categories": [
+      "フィギュア"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/houshou_marine_sp_en.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_01.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_03.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_04.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_05.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_06.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_07.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_08.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_09.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_10.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_11.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_12.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/houshoumarine_1-7scalefigure/Houshou_20Marine_figure_13.webp"
+    ],
+    "min_price": 31800,
+    "max_price": 31800,
+    "published_at": "2026-12-18T12:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15652681122012",
     "handle": "rosamiasisters_asmr_sleepover",
     "title_jp": "RosaMiA「三姉妹とお泊まり」ASMRボイス",
