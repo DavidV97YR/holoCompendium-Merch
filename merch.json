@@ -33418,8 +33418,8 @@
     "min_price": 660,
     "max_price": 660,
     "published_at": "2025-12-22T18:00:06+09:00",
-    "is_available": true,
-    "delisted_at": null,
+    "is_available": false,
+    "delisted_at": "2026-12-18T08:00:47.687Z",
     "categories": [
       "バッジ・ピンバッジ"
     ],
