@@ -1,5 +1,58 @@
 [
   {
+    "product_id": "15624321859804",
+    "handle": "reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit",
+    "title_jp": "ランダム箔押し缶バッジ 正月衣装ver.（ReGLOSS＋FLOW GLOW）",
+    "title_en": "Random Foil-Stamped Button Badge New Year Outfit ver.  (ReGLOSS + FLOW GLOW)",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "randomfoilstampedbuttonbadge_newyearoutfitver",
+      "Recommended_MERCH",
+      "Talent_一条莉々華",
+      "Talent_儒烏風亭らでん",
+      "Talent_水宮枢",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_虎金妃笑虎",
+      "Talent_輪堂千速",
+      "Talent_轟はじめ",
+      "Talent_音乃瀬奏",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "randomfoilstampedbuttonbadge_newyearoutfitver",
+      "Recommended_MERCH",
+      "Talent_一条莉々華",
+      "Talent_儒烏風亭らでん",
+      "Talent_水宮枢",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_虎金妃笑虎",
+      "Talent_輪堂千速",
+      "Talent_轟はじめ",
+      "Talent_音乃瀬奏",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS"
+    ],
+    "categories": [
+      "バッジ・ピンバッジ"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit/20261127_holo_shogatu_badge_banner_RLFG_1080x1080_EN_01.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit/20261204_holo_shogatu_badge_banner__RLFG_1080x1080_EN_02.webp"
+    ],
+    "min_price": 660,
+    "max_price": 660,
+    "published_at": "2026-12-18T19:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15631242002652",
     "handle": "hololive_manzaivoicecollection_2026",
     "title_jp": "ホロライブ 聴き漫才ボイス2026",
@@ -33418,8 +33471,8 @@
     "min_price": 660,
     "max_price": 660,
     "published_at": "2025-12-22T18:00:06+09:00",
-    "is_available": false,
-    "delisted_at": "2026-12-18T08:00:47.687Z",
+    "is_available": true,
+    "delisted_at": null,
     "categories": [
       "バッジ・ピンバッジ"
     ],
