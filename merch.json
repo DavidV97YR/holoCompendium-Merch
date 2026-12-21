@@ -69071,7 +69071,7 @@
     "min_price": 3740,
     "max_price": 3740,
     "published_at": "2024-12-16T17:00:12+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null,
     "categories": [
       "ぬいぐるみ"
