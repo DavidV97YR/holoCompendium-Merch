@@ -1,5 +1,77 @@
 [
   {
+    "product_id": "15657480519900",
+    "handle": "holoplus_sakuramiko_2ndlive_bloomingparade_purchasebonus",
+    "title_jp": "【ホロプラス】さくらみこ 2nd Live “Blooming Parade!!”オンライン配信チケット購入特典SP壁紙",
+    "title_en": "[holoplus] Sakura Miko 2nd Live “Blooming Parade!!” Online Streaming Ticket Purchase Bonus: Smartphone Wallpapers",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_さくらみこ",
+      "Unit_ホロライブ0期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_さくらみこ",
+      "Unit_ホロライブ0期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holoplus_sakuramiko_2ndlive_bloomingparade_purchasebonus/SakuraMiko_Live_SP_EC_EN_1.webp"
+    ],
+    "min_price": 0,
+    "max_price": 0,
+    "published_at": "2026-12-21T12:00:04+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15653049467100",
+    "handle": "holoplus_tokinosora_9thanniversaryparty_everydayoflight",
+    "title_jp": "【ホロプラス】ときのそら 9th Anniversary Party「Everyday of Light」感想コメントPC壁紙",
+    "title_en": "[holoplus] Tokino Sora 9th Anniversary Party “Everyday of Light” PC Wallpaper Featuring Fan Comments",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_ときのそら",
+      "Unit_ホロライブ0期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_ときのそら",
+      "Unit_ホロライブ0期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holoplus_tokinosora_9thanniversaryparty_everydayoflight/TokinoSora_Live_commentBG_EC_EN.webp"
+    ],
+    "min_price": 0,
+    "max_price": 0,
+    "published_at": "2026-12-21T12:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15624321859804",
     "handle": "reglossflowglow_randomfoilstampedbuttonbadge_newyearoutfit",
     "title_jp": "ランダム箔押し缶バッジ 正月衣装ver.（ReGLOSS＋FLOW GLOW）",
