@@ -1,5 +1,62 @@
 [
   {
+    "product_id": "15530439442619",
+    "handle": "ichinoseuruha-birthday2026",
+    "title_jp": "一ノ瀬うるは 誕生日記念2026",
+    "title_en": "Ichinose Uruha Birthday Merch2026",
+    "tags_jp": [
+      "NEW",
+      "TYPE_その他",
+      "TYPE_グッズ",
+      "TYPE_雑貨・小物",
+      "コンビニ決済終了日:2026-12-30",
+      "一ノ瀬うるは",
+      "終了日指定あり"
+    ],
+    "tags_en": [
+      "NEW",
+      "TYPE_その他",
+      "TYPE_グッズ",
+      "TYPE_雑貨・小物",
+      "コンビニ決済終了日:2026-12-30",
+      "一ノ瀬うるは",
+      "終了日指定あり"
+    ],
+    "categories": [
+      "バッジ・ピンバッジ",
+      "ぬいぐるみ",
+      "タペストリー"
+    ],
+    "merch_categories": [
+      "記念グッズ"
+    ],
+    "series": [],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/03_thumbnail_b9082638-3751-444e-a695-af0bdad35de8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/06____2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/07_cbb08e9f-ce56-49d8-b6e4-bb86c41a2ecf.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/07_30a9ba07-4a30-47fc-95ab-15e64494185c.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/07_49bb3356-cb1b-4682-a256-907665dcd339.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/VSPO/ichinoseuruha-birthday2026/07_e8c49529-70bd-4d84-9976-d7ebd62f89e1.webp"
+    ],
+    "min_price": 500,
+    "max_price": 13500,
+    "published_at": "2026-12-23T19:18:58+09:00",
+    "is_available": true,
+    "delisted_at": null,
+    "sale_start": null,
+    "sale_end": "2027-01-07T00:00:00+09:00",
+    "sale_v": 3,
+    "shop_files": [
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png",
+      "files/png"
+    ]
+  },
+  {
     "product_id": "15530437607611",
     "handle": "ichinoseuruha-birthday2026-postcard",
     "title_jp": "一ノ瀬うるは 誕生日記念2026 直筆サイン入りポストカード抽選応募ページ",
