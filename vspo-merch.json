@@ -149,7 +149,7 @@
     "min_price": 650,
     "max_price": 12250,
     "published_at": "2026-12-10T12:30:04+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null,
     "sale_start": "2026-12-10T12:30:00+09:00",
     "sale_end": "2026-12-23T16:59:00+09:00",
