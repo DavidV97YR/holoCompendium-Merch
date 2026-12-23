@@ -1,5 +1,38 @@
 [
   {
+    "product_id": "15653045534940",
+    "handle": "hakuikoyori_1stalbum_firststep_reissue",
+    "title_jp": "博衣こより 1st Album『FIRST STEP』復刻盤",
+    "title_en": "Hakui Koyori 1st Album \"FIRST STEP\" Reissue Edition",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_博衣こより",
+      "Unit_秘密結社holoX",
+      "予約販売"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_博衣こより",
+      "Unit_秘密結社holoX",
+      "予約販売"
+    ],
+    "categories": [
+      "CD・LP・BD"
+    ],
+    "merch_categories": [],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_1stalbum_firststep_reissue/koyori_CD__top_261207.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hakuikoyori_1stalbum_firststep_reissue/koyori_CD__01EN_261207.webp"
+    ],
+    "min_price": 3300,
+    "max_price": 3300,
+    "published_at": "2026-12-23T12:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15675280261340",
     "handle": "hakuikoyori_1stlive_dreamspark_secondaryorder",
     "title_jp": "【2次販売】Hakui Koyori 1st Live “Dream Spark”ライブグッズ",
