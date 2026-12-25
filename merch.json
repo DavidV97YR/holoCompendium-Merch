@@ -1,5 +1,59 @@
 [
   {
+    "product_id": "15699652509916",
+    "handle": "hololivegen0_anniversary_2026",
+    "title_jp": "hololive Generation 0 Anniversary Parade -Celestial-",
+    "title_en": "hololive Generation 0 Anniversary Parade -Celestial-",
+    "tags_jp": [
+      "AnniversaryParade-Celestial-",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_AZKi",
+      "Talent_さくらみこ",
+      "Talent_ときのそら",
+      "Talent_ロボ子さん",
+      "Talent_星街すいせい",
+      "Unit_ホロライブ0期生",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "AnniversaryParade-Celestial-",
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_AZKi",
+      "Talent_さくらみこ",
+      "Talent_ときのそら",
+      "Talent_ロボ子さん",
+      "Talent_星街すいせい",
+      "Unit_ホロライブ0期生",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "バッジ・ピンバッジ",
+      "生活雑貨"
+    ],
+    "merch_categories": [
+      "ユニット記念グッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_8.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_9.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/hololivegen0_anniversary_2026/holo_Gen0_AnniversaryParade_-Celestial-_EN_261204_ol_10.webp"
+    ],
+    "min_price": 1100,
+    "max_price": 14850,
+    "published_at": "2026-12-25T21:10:05+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15678968758492",
     "handle": "inugamikorone_retrogameinspiredmerch",
     "title_jp": "戌神ころね レトロゲームっぽいグッズ",
