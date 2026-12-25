@@ -1,5 +1,47 @@
 [
   {
+    "product_id": "15678968758492",
+    "handle": "inugamikorone_retrogameinspiredmerch",
+    "title_jp": "戌神ころね レトロゲームっぽいグッズ",
+    "title_en": "Inugami Korone Retro Game-Inspired Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_戌神ころね",
+      "Unit_ホロライブゲーマーズ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_戌神ころね",
+      "Unit_ホロライブゲーマーズ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "キーホルダー・ストラップ",
+      "バッジ・ピンバッジ",
+      "アパレル・アパレル小物",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/inugamikorone_retrogameinspiredmerch/holo_Inugami_Korone_Retro_Game-Inspired_Merch_banner_EN_1217_7.webp"
+    ],
+    "min_price": 2750,
+    "max_price": 17050,
+    "published_at": "2026-12-25T20:30:04+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15700500152540",
     "handle": "talentlogo_acryliccharm",
     "title_jp": "タレントロゴアクリルチャーム",
