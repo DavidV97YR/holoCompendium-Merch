@@ -1,5 +1,53 @@
 [
   {
+    "product_id": "15706758316252",
+    "handle": "momosuzunene_agiftformymaster",
+    "title_jp": "桃鈴ねね ご主人様へ♡ねねメイドからのプレゼント",
+    "title_en": "Momosuzu Nene A Gift for My Master♡ From Nene the Maid",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_桃鈴ねね",
+      "Unit_ホロライブ5期生",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Recommended_デジタルコンテンツ",
+      "Talent_桃鈴ねね",
+      "Unit_ホロライブ5期生",
+      "デジタルコンテンツ",
+      "受注生産商品"
+    ],
+    "categories": [
+      "キーホルダー・ストラップ",
+      "ボイス",
+      "生活雑貨",
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "タレントプレミアムグッズ",
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_7.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/momosuzunene_agiftformymaster/holo_MomosuzuNene_maid_banner_EN_261222_ol_8.webp"
+    ],
+    "min_price": 1650,
+    "max_price": 19800,
+    "published_at": "2026-12-26T19:05:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15648222937308",
     "handle": "asobimawari-tai_gurugroove_03",
     "title_jp": "アソビ★まわり隊！のGURU★GROOVE 03",
