@@ -1,5 +1,53 @@
 [
   {
+    "product_id": "15679691948252",
+    "handle": "holooutholoin_audiostory_foryoureyesonly",
+    "title_jp": "ゆくホロくるホロ舞台裏ボイス～2026▷2027～",
+    "title_en": "holo Out, holo In Audio Story: For Your Eyes Only ~2026▷2027~",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_一条莉々華",
+      "Talent_尾丸ポルカ",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_輪堂千速",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ5期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_一条莉々華",
+      "Talent_尾丸ポルカ",
+      "Talent_綺々羅々ヴィヴィ",
+      "Talent_輪堂千速",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ5期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "ボイス"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holooutholoin_audiostory_foryoureyesonly/20261228_yukuholokuruholo_EN_02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holooutholoin_audiostory_foryoureyesonly/20261228_yukuholokuruholo_EN_03.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holooutholoin_audiostory_foryoureyesonly/20261228_yukuholokuruholo_EN_04.webp"
+    ],
+    "min_price": 1000,
+    "max_price": 4000,
+    "published_at": "2026-12-28T18:00:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15699786989788",
     "handle": "advent_horrorvoicedrama_childrenofthefalsegarden",
     "title_jp": "ホロライブ -Advent- ホラーボイス「終焉の揺り籠」",
