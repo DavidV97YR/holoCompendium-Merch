@@ -1,5 +1,55 @@
 [
   {
+    "product_id": "15701253685468",
+    "handle": "holo-jong_newyearmerch",
+    "title_jp": "ホロライブ麻雀 -ホロじゃん- お正月グッズ",
+    "title_en": "hololive Mahjong -holo-jong- New Year's Merch",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_水宮枢",
+      "Talent_轟はじめ",
+      "Talent_音乃瀬奏",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_MERCH",
+      "Talent_水宮枢",
+      "Talent_轟はじめ",
+      "Talent_音乃瀬奏",
+      "Talent_響咲リオナ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "受注生産商品"
+    ],
+    "categories": [
+      "アクリルスタンド・アクリルパネル",
+      "キーホルダー・ストラップ",
+      "バッジ・ピンバッジ",
+      "ステーショナリー"
+    ],
+    "merch_categories": [
+      "OTHERS"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_3.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_4.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_5.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_6.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/holo-jong_newyearmerch/holo_holojyan_banner_EN_261216_ol_7.webp"
+    ],
+    "min_price": 880,
+    "max_price": 4400,
+    "published_at": "2026-12-28T18:30:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15679691948252",
     "handle": "holooutholoin_audiostory_foryoureyesonly",
     "title_jp": "ゆくホロくるホロ舞台裏ボイス～2026▷2027～",
