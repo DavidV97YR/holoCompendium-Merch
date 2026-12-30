@@ -128115,7 +128115,7 @@
     "min_price": 4500,
     "max_price": 15400,
     "published_at": "2023-03-18T10:00:02+09:00",
-    "is_available": true,
+    "is_available": false,
     "delisted_at": null,
     "categories": [
       "ステーショナリー"
