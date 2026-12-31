@@ -600,7 +600,7 @@
     "min_price": 8000,
     "max_price": 8000,
     "published_at": "2026-12-25T19:03:41+09:00",
-    "is_available": false,
+    "is_available": true,
     "delisted_at": null,
     "sale_start": "2026-12-31T09:00:00+09:00",
     "sale_end": "2027-01-15T00:00:00+09:00",
