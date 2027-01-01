@@ -1,5 +1,100 @@
 [
   {
+    "product_id": "15666355405020",
+    "handle": "choudododosheepfest_pclivewallpaper",
+    "title_jp": "超ドドド級羊祭！ PC用動く壁紙",
+    "title_en": "Chou DODODO Sheep Fest! PC Live Wallpaper",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_角巻わため",
+      "Unit_ホロライブ4期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_角巻わため",
+      "Unit_ホロライブ4期生",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "OTHERS"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/choudododosheepfest_pclivewallpaper/20270101_ChouDODODOSheepFestPCLiveWallpaper_en_2.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/choudododosheepfest_pclivewallpaper/20270101_ChouDODODOSheepFestPCLiveWallpaper_en_3.webp"
+    ],
+    "min_price": 1000,
+    "max_price": 1000,
+    "published_at": "2027-01-01T21:30:03+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
+    "product_id": "15664614736092",
+    "handle": "choudododosheepfest_audiodrama",
+    "title_jp": "ホロライブ 超ドドド級羊祭！ボイスドラマ",
+    "title_en": "hololive Chou DODODO Sheep Fest! Audio Drama",
+    "tags_jp": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_IRyS",
+      "Talent_アーニャ・メルフィッサ",
+      "Talent_獅白ぼたん",
+      "Talent_虎金妃笑虎",
+      "Talent_角巻わため",
+      "Talent_轟はじめ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ-Promise-",
+      "Unit_ホロライブ4期生",
+      "Unit_ホロライブ5期生",
+      "Unit_ホロライブholoro",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "tags_en": [
+      "Group_ホロライブ",
+      "Recommended_デジタルコンテンツ",
+      "Talent_IRyS",
+      "Talent_アーニャ・メルフィッサ",
+      "Talent_獅白ぼたん",
+      "Talent_虎金妃笑虎",
+      "Talent_角巻わため",
+      "Talent_轟はじめ",
+      "Unit_FLOWGLOW",
+      "Unit_ReGLOSS",
+      "Unit_ホロライブ-Promise-",
+      "Unit_ホロライブ4期生",
+      "Unit_ホロライブ5期生",
+      "Unit_ホロライブholoro",
+      "デジタルのみ",
+      "デジタルコンテンツ"
+    ],
+    "categories": [
+      "ボイス"
+    ],
+    "merch_categories": [
+      "デジタルコンテンツ"
+    ],
+    "images": [
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/choudododosheepfest_audiodrama/20270101_ChouDODODOSheepFest_Audio_Drama_EN_02.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/choudododosheepfest_audiodrama/20270101_ChouDODODOSheepFest_Audio_Drama_EN_03.webp",
+      "https://pub-0298b2301e1648378bb71f8c2d22c63b.r2.dev/Products/choudododosheepfest_audiodrama/20270101_ChouDODODOSheepFest_Audio_Drama_EN_04.webp"
+    ],
+    "min_price": 1500,
+    "max_price": 1500,
+    "published_at": "2027-01-01T21:30:02+09:00",
+    "is_available": true,
+    "delisted_at": null
+  },
+  {
     "product_id": "15712586989788",
     "handle": "holooutholoinandcountdownlive2026-2027_merch",
     "title_jp": "ゆくホロくるホロ ＆ COUNTDOWN LIVE 2026▷2027 グッズ",
